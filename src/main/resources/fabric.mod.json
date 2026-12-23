@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "enchanttracker",
+  "version": "${version}",
+  "name": "Enchant Tracker",
+  "description": "Movable HUD that counts blocks remaining until your next enchantment upgrade.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.enchanttracker.EnchantTrackerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
