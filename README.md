@@ -8,7 +8,6 @@ A client-side Fabric mod for **Minecraft 26.4.1**, built specifically for the **
 - **Minebounds Auto-Sync:** Automatically scans Minebounds enchantment menus and syncs your exact quest progress (`current/target`) to the HUD.
 - **Live Block Tracking:** Increments tracked quests as you mine, with ghost-block verification and completion alerts.
 - **Customizable HUD:** Press **`H`** (or run `/etrack move`) to drag the HUD anywhere and resize it using the bottom-right corner handle.
-- **Dynamic Scaling:** Automatically scales and stays anchored when switching between fullscreen and windowed mode.
 
 ## Commands
 - `/etrack move` — Open the HUD position & resize screen
